@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queue-N-Care | My Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="book.html">Book Appointment</a></li>
+      <li><a href="appointments.html">My Appointments</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>My Appointments</h1>
+
+    <!-- Queue Indicator: shows today's count -->
+    <div id="queue-indicator" class="queue-indicator"></div>
+
+    <!-- Upcoming Appointments -->
+    <section>
+      <h2>Upcoming Appointments</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Doctor</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Estimated Cost</th>
+          </tr>
+        </thead>
+        <tbody id="upcoming-body">
+          <!-- Populated by JavaScript -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Past Appointments -->
+    <section>
+      <h2>Past Appointments</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Doctor</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Estimated Cost</th>
+          </tr>
+        </thead>
+        <tbody id="past-body">
+          <!-- Populated by JavaScript -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
